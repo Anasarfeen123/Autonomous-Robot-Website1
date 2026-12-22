@@ -1,5 +1,8 @@
 # Autonomous Warehouse Robot: project website
 
+> [!NOTE]
+> This is an old copy and is no longer updated. The current site is at [autonom-rover-mic.onrender.com](https://autonom-rover-mic.onrender.com), and its code is in [Vision-based-Rover/Autonomous-Rover-Website](https://github.com/Vision-based-Rover/Autonomous-Rover-Website).
+
 The website for AWR, a student project building a robot that learns to find its way around a warehouse. The navigation policy is trained in simulation with reinforcement learning (PPO); building the physical robot is the next phase.
 
 ![The AWR home page, with the headline "Trained to navigate. Built to scale."](docs/screenshot.png)
